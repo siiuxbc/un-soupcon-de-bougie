@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Un Soupçon de Bougie — Bougies artisanales en cire de soja | Avignon</title>
+  <meta name="description" content="Créations artisanales en cire de soja aux fragrances de Grasse. Fait main avec amour, pour une ambiance cosy et gourmande. Bougies à 18 €, Pack Découverte et Pack Mystère. Commande en DM Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Bandeau annonce ===== -->
+  <div class="annonce">
+    ✨ Bougies artisanales à <strong>18&nbsp;€ pièce</strong> — commande en DM Instagram ✨
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="haut">
+    <div class="header-inner">
+      <a class="logo" href="#haut">
+        <span class="logo-icone">🕯️</span>
+        <span class="logo-texte">Un Soupçon<br><em>de Bougie</em></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#boutique">La Boutique</a>
+        <a href="#pack-decouverte">Pack Découverte</a>
+        <a href="#pack-mystere">Pack Mystère</a>
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-panier" id="btn-panier" aria-label="Ouvrir le panier">
+          🧺 <span class="panier-compteur" id="panier-compteur">0</span>
+        </button>
+        <button class="btn-burger" id="btn-burger" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-flamme">🔥</div>
+    <p class="hero-surtitle">Avignon · Fait main avec amour</p>
+    <h1>Des bougies qui sentent <em>bon le bonheur</em></h1>
+    <p class="hero-texte">
+      Créations artisanales en <strong>cire de soja</strong> aux fragrances de <strong>Grasse</strong>,
+      pour une ambiance cosy et gourmande. Décorées à la main, thème par thème :
+      Noël, Halloween, Été, Saint-Valentin… et bien d'autres soupçons de magie.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-principal" href="#boutique">Découvrir la boutique</a>
+      <a class="btn btn-secondaire" href="#pack-mystere">🎲 Tenter le Pack Mystère</a>
+    </div>
+    <div class="hero-badges">
+      <span>🌿 Cire de soja naturelle</span>
+      <span>🌸 Fragrances de Grasse</span>
+      <span>🖐️ 100&nbsp;% fait main</span>
+    </div>
+  </section>
+
+  <!-- ===== Boutiques / produits ===== -->
+  <section class="section" id="boutique">
+    <div class="section-tete">
+      <h2>La Boutique</h2>
+      <p>Toutes nos bougies artisanales sont à <strong>18&nbsp;€ pièce</strong>. Cliquez sur « Ajouter » pour composer votre commande, puis finalisez en DM Instagram.</p>
+    </div>
+    <div class="filtres" id="filtres">
+      <button class="filtre actif" data-theme="tous">Tout voir</button>
+      <button class="filtre" data-theme="noel">🎄 Noël</button>
+      <button class="filtre" data-theme="halloween">🎃 Halloween</button>
+      <button class="filtre" data-theme="ete">☀️ Été</button>
+      <button class="filtre" data-theme="saint-valentin">💗 Saint-Valentin</button>
+    </div>
+    <div class="grille" id="grille-produits"></div>
+  </section>
+
+  <!-- ===== Pack Découverte ===== -->
+  <section class="section pack-section decouverte" id="pack-decouverte">
+    <div class="pack-carte">
+      <div class="pack-visuel">
+        <div class="pack-emojis">
+          <span>🎄</span><span>🎃</span><span>☀️</span><span>💗</span>
+        </div>
+        <p class="pack-badge">Produit d'appel</p>
+      </div>
+      <div class="pack-contenu">
+        <h2>Pack Découverte</h2>
+        <p class="pack-accroche">4 bougies, 4 saisons, 4 façons de nous découvrir.</p>
+        <ul class="pack-liste">
+          <li>🎄 <strong>1 bougie Noël</strong> — notre univers féerique hivernal</li>
+          <li>🎃 <strong>1 bougie Halloween</strong> — esprit forêt malicieuse</li>
+          <li>☀️ <strong>1 bougie Été</strong> — douceur des jardins fleuris</li>
+          <li>💗 <strong>1 bougie Saint-Valentin</strong> — gourmandise amoureuse</li>
+        </ul>
+        <p class="pack-prix">72&nbsp;€ <span class="pack-par">soit 18&nbsp;€ / bougie</span></p>
+        <p class="pack-note">Le pack idéal pour offrir (ou se faire plaisir) à chaque saison de l'année.</p>
+        <button class="btn btn-principal btn-ajouter-pack"
+          data-nom="Pack Découverte (4 bougies saisonnières)"
+          data-prix="72"
+          data-emoji="🎁">Ajouter le Pack Découverte — 72&nbsp;€</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pack Mystère ===== -->
+  <section class="section pack-section mystere" id="pack-mystere">
+    <div class="pack-carte">
+      <div class="pack-visuel">
+        <div class="pack-emojis"><span class="point-interrogation">❓</span></div>
+        <p class="pack-badge pack-badge-or">Édition limitée</p>
+      </div>
+      <div class="pack-contenu">
+        <h2>Pack Mystère</h2>
+        <p class="pack-accroche">1 bougie surprise tirée au hasard parmi 10 modèles…</p>
+        <ul class="pack-liste">
+          <li>🎲 <strong>1 bougie mystère</strong> choisie au hasard parmi 10 modèles de la boutique</li>
+          <li>💎 <strong>1 chance sur 200</strong> de décrocher le <strong>modèle mystère PREMIUM</strong>, une pièce unique et exceptionnelle</li>
+          <li>🎁 Emballage surprise, prêt à offrir</li>
+        </ul>
+        <p class="pack-prix">18&nbsp;€ <span class="pack-par">1 bougie</span></p>
+        <p class="pack-note">Le suspense fait partie du plaisir… Et qui sait, peut-être tomberez-vous sur la pièce premium&nbsp;?</p>
+        <div class="mystere-demo">
+          <button class="btn btn-or" id="btn-tirage">🎲 Révéler ma bougie (démo)</button>
+          <div class="tirage-resultat" id="tirage-resultat" hidden></div>
+        </div>
+        <button class="btn btn-principal btn-ajouter-pack"
+          data-nom="Pack Mystère (1 bougie surprise)"
+          data-prix="18"
+          data-emoji="❓">Ajouter le Pack Mystère — 18&nbsp;€</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Savoir-faire ===== -->
+  <section class="section" id="savoir-faire">
+    <div class="section-tete">
+      <h2>Notre savoir-faire</h2>
+      <p>Chaque bougie est coulée, décorée et parfumée à la main, en petites séries.</p>
+    </div>
+    <div class="atouts">
+      <article class="atout">
+        <span class="atout-icone">🌿</span>
+        <h3>Cire de soja</h3>
+        <p>Une cire végétale naturelle, à la combustion propre et longue durée, douce pour votre intérieur.</p>
+      </article>
+      <article class="atout">
+        <span class="atout-icone">🌸</span>
+        <h3>Fragrances de Grasse</h3>
+        <p>Nous sélectionnons nos parfums au cœur de la capitale mondiale du parfum, pour des senteurs gourmandes et délicates.</p>
+      </article>
+      <article class="atout">
+        <span class="atout-icone">🖐️</span>
+        <h3>Fait main à Avignon</h3>
+        <p>Chaque pièce est unique : figurines, décorations et finitions sont réalisées une à une, avec amour.</p>
+      </article>
+      <article class="atout">
+        <span class="atout-icone">💌</span>
+        <h3>Commande en DM</h3>
+        <p>Pas de boutique compliquée : vous composez votre panier ici, puis vous nous écrivez en message privé sur Instagram.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <h2>Commander est un jeu d'enfant</h2>
+    <ol class="etapes">
+      <li><span>1</span> Ajoutez vos bougies préférées au panier</li>
+      <li><span>2</span> Cliquez sur « Commander via Instagram »</li>
+      <li><span>3</span> Envoyez votre récapitulatif en DM — on s'occupe du reste&nbsp;! 💌</li>
+    </ol>
+    <a class="btn btn-insta" id="lien-commande" href="https://www.instagram.com/un_soupcon_de_bougie/" target="_blank" rel="noopener">
+      📸 Commander via Instagram @un_soupcon_de_bougie
+    </a>
+    <p class="contact-ville">📍 Avignon — livraison locale &amp; retrait possibles (détails en DM)</p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p class="footer-logo">🕯️ Un Soupçon de Bougie</p>
+    <p>Créations artisanales en cire de soja aux fragrances de Grasse.</p>
+    <a href="https://www.instagram.com/un_soupcon_de_bougie/" target="_blank" rel="noopener">📸 @un_soupcon_de_bougie</a>
+    <p class="footer-mention">Fait main avec amour à Avignon · © <span id="annee"></span> Un Soupçon de Bougie</p>
+  </footer>
+
+  <!-- ===== Panier (drawer) ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="panier" id="panier" aria-label="Panier">
+    <div class="panier-tete">
+      <h3>🧺 Votre panier</h3>
+      <button class="panier-fermer" id="panier-fermer" aria-label="Fermer le panier">✕</button>
+    </div>
+    <div class="panier-contenu" id="panier-contenu"></div>
+    <div class="panier-total">
+      <span>Total</span>
+      <strong id="panier-total-valeur">0&nbsp;€</strong>
+    </div>
+    <a class="btn btn-insta panier-commander" id="panier-commander" href="https://www.instagram.com/un_soupcon_de_bougie/" target="_blank" rel="noopener">
+      📸 Commander via Instagram
+    </a>
+    <p class="panier-info">Votre commande sera envoyée en message privé : le récapitulatif est copié automatiquement, il ne reste qu'à le coller dans le DM&nbsp;😊</p>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
