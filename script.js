@@ -76,22 +76,22 @@ const PRODUITS = [
     description: 'La Highland cow des prairies fleuries, au parfum d’herbe fraîche et de fleurs sauvages.'
   },
   {
-    id: 'coeur-fondant',
-    nom: 'Cœur Fondant',
+    id: 'marguerite-des-ours',
+    nom: 'Marguerite des Ours',
     theme: 'saint-valentin',
     themeLabel: '💗 Saint-Valentin',
-    emoji: '💖',
+    emoji: '🌼',
     image: 'images/marshmallow-04.jpg',
-    description: 'Fleurs et gourmandises au cœur de la bougie : la déclaration parfaite.'
+    description: 'Marguerites délicates et petit ourson : la bougie tendresse par excellence.'
   },
   {
-    id: 'fraise-seduisante',
-    nom: 'Fraise Séduisante',
+    id: 'hibou-seduisant',
+    nom: 'Hibou Séduisant',
     theme: 'saint-valentin',
     themeLabel: '💗 Saint-Valentin',
-    emoji: '🍓',
+    emoji: '🦉',
     image: 'images/marshmallow-02.jpg',
-    description: 'Fraises sucrées et pétales de rose : un bouquet gourmand à faire fondre.'
+    description: 'Un hibou tout doux, lové dans sa fondue blanche, pour une déclaration pleine de charme.'
   }
 ];
 
@@ -103,7 +103,7 @@ const GALERIE = [
   'images/foret-04.jpg', 'images/foret-05.jpg', 'images/foret-06.jpg'
 ];
 
-const PRIX_UNITAIRE = 18;
+const PRIX_UNITAIRE = 15;
 const CHANCES_PREMIUM = 10;
 const TOTAL_TIRAGE = 200;
 const MODELE_PREMIUM = { nom: 'Modèle Mystère PREMIUM ✨', emoji: '💎' };
