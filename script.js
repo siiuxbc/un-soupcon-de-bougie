@@ -9,7 +9,7 @@ const PRODUITS = [
     theme: 'noel',
     themeLabel: '🎄 Noël',
     emoji: '🧝',
-    fond: 'linear-gradient(160deg, #b8d0e8, #e8f1fa)',
+    image: 'images/noel-01.jpg',
     description: 'Un lutin friand lové dans son pot, senteurs de chocolat chaud et de pain d’épices.'
   },
   {
@@ -18,7 +18,7 @@ const PRODUITS = [
     theme: 'noel',
     themeLabel: '🎄 Noël',
     emoji: '🍡',
-    fond: 'linear-gradient(160deg, #f4e3d0, #fdf1e3)',
+    image: 'images/marshmallow-03.jpg',
     description: 'Guimauves fondantes et douceur vanillée : la bougie la plus gourmande de l’hiver.'
   },
   {
@@ -27,7 +27,7 @@ const PRODUITS = [
     theme: 'noel',
     themeLabel: '🎄 Noël',
     emoji: '🍫',
-    fond: 'linear-gradient(160deg, #d9b98c, #f0e0c8)',
+    image: 'images/marshmallow-05.jpg',
     description: 'Un écrin doré au parfum de praliné croquant, pour les gourmands exigeants.'
   },
   {
@@ -36,7 +36,7 @@ const PRODUITS = [
     theme: 'halloween',
     themeLabel: '🎃 Halloween',
     emoji: '🎃',
-    fond: 'linear-gradient(160deg, #e8a24b, #f7d9a8)',
+    image: 'images/foret-06.jpg',
     description: 'Sourire grimaçant et parfum épicé de potiron : Halloween version cosy.'
   },
   {
@@ -45,7 +45,7 @@ const PRODUITS = [
     theme: 'halloween',
     themeLabel: '🎃 Halloween',
     emoji: '🦉',
-    fond: 'linear-gradient(160deg, #8a9a6b, #cfd8b8)',
+    image: 'images/foret-01.jpg',
     description: 'Champignons, feuilles mortes et un hibou mystérieux : balade en forêt automnale.'
   },
   {
@@ -54,7 +54,7 @@ const PRODUITS = [
     theme: 'halloween',
     themeLabel: '🍂 Automne',
     emoji: '🐿️',
-    fond: 'linear-gradient(160deg, #c98a3d, #ecd3a8)',
+    image: 'images/foret-02.jpg',
     description: 'Glands, feuilles dorées et sous-bois : un écureuil au parfum boisé et réconfortant.'
   },
   {
@@ -63,7 +63,7 @@ const PRODUITS = [
     theme: 'ete',
     themeLabel: '☀️ Été',
     emoji: '🦔',
-    fond: 'linear-gradient(160deg, #a8c686, #e2efcf)',
+    image: 'images/foret-03.jpg',
     description: 'Un petit hérisson dans un jardin fleuri, senteurs de fleurs blanches et de miel.'
   },
   {
@@ -72,7 +72,7 @@ const PRODUITS = [
     theme: 'ete',
     themeLabel: '☀️ Été',
     emoji: '🐮',
-    fond: 'linear-gradient(160deg, #b39ddb, #e6dcf5)',
+    image: 'images/foret-05.jpg',
     description: 'La Highland cow des prairies fleuries, au parfum d’herbe fraîche et de fleurs sauvages.'
   },
   {
@@ -81,7 +81,7 @@ const PRODUITS = [
     theme: 'saint-valentin',
     themeLabel: '💗 Saint-Valentin',
     emoji: '💖',
-    fond: 'linear-gradient(160deg, #f2a0a5, #fde3e5)',
+    image: 'images/marshmallow-04.jpg',
     description: 'Fleurs et gourmandises au cœur de la bougie : la déclaration parfaite.'
   },
   {
@@ -90,9 +90,17 @@ const PRODUITS = [
     theme: 'saint-valentin',
     themeLabel: '💗 Saint-Valentin',
     emoji: '🍓',
-    fond: 'linear-gradient(160deg, #e86a7a, #fbcfd6)',
+    image: 'images/marshmallow-02.jpg',
     description: 'Fraises sucrées et pétales de rose : un bouquet gourmand à faire fondre.'
   }
+];
+
+const GALERIE = [
+  'images/marshmallow-01.jpg', 'images/marshmallow-02.jpg', 'images/marshmallow-03.jpg',
+  'images/marshmallow-04.jpg', 'images/marshmallow-05.jpg', 'images/noel-01.jpg',
+  'images/noel-02.jpg', 'images/noel-03.jpg', 'images/noel-04.jpg', 'images/noel-05.jpg',
+  'images/foret-01.jpg', 'images/foret-02.jpg', 'images/foret-03.jpg',
+  'images/foret-04.jpg', 'images/foret-05.jpg', 'images/foret-06.jpg'
 ];
 
 const PRIX_UNITAIRE = 18;
@@ -143,9 +151,10 @@ function afficherProduits(theme = 'tous') {
     const carte = document.createElement('article');
     carte.className = 'carte';
     carte.innerHTML = `
-      <div class="carte-visuel" style="background:${p.fond}">
+      <div class="carte-visuel">
+        <img src="${p.image}" alt="Bougie ${p.nom}" loading="lazy">
         <span class="carte-theme">${p.themeLabel}</span>
-        ${p.emoji}
+        <span class="carte-emoji">${p.emoji}</span>
       </div>
       <div class="carte-contenu">
         <h3>${p.nom}</h3>
@@ -283,6 +292,15 @@ document.getElementById('lien-commande').addEventListener('click', () => {
     );
   }
 });
+
+/* ================= Galerie ================= */
+
+const galerieEl = document.getElementById('galerie-grille');
+if (galerieEl) {
+  galerieEl.innerHTML = GALERIE.map(src =>
+    `<figure class="galerie-item"><img src="${src}" alt="Création artisanale Un Soupçon de Bougie" loading="lazy"></figure>`
+  ).join('');
+}
 
 /* ================= Démo tirage Pack Mystère ================= */
 
