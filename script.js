@@ -9,7 +9,7 @@ const PRODUITS = [
     theme: 'noel',
     themeLabel: '🎄 Noël',
     emoji: '🧝',
-    image: 'images/noel-01.jpg',
+    image: 'images/noel-02.jpg',
     description: 'Un lutin friand lové dans son pot, senteurs de chocolat chaud et de pain d’épices.'
   },
   {
