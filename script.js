@@ -104,7 +104,8 @@ const GALERIE = [
 ];
 
 const PRIX_UNITAIRE = 18;
-const CHANCE_PREMIUM = 200;
+const CHANCES_PREMIUM = 10;
+const TOTAL_TIRAGE = 200;
 const MODELE_PREMIUM = { nom: 'Modèle Mystère PREMIUM ✨', emoji: '💎' };
 
 /* ================= État panier ================= */
@@ -313,15 +314,15 @@ btnTirage.addEventListener('click', () => {
   tirageResultat.hidden = true;
 
   setTimeout(() => {
-    const premium = Math.floor(Math.random() * CHANCE_PREMIUM) === 0;
+    const premium = Math.floor(Math.random() * TOTAL_TIRAGE) < CHANCES_PREMIUM;
     tirageResultat.hidden = false;
     tirageResultat.classList.toggle('premium', premium);
 
     if (premium) {
-      tirageResultat.innerHTML = `💎 <strong>INCROYABLE !</strong> Vous avez décroché le <strong>${MODELE_PREMIUM.nom}</strong> (1 chance sur ${CHANCE_PREMIUM}) !<br>Une pièce unique et exceptionnelle vous attend 🤩`;
+      tirageResultat.innerHTML = `💎 <strong>INCROYABLE !</strong> Vous avez décroché le <strong>${MODELE_PREMIUM.nom}</strong> (${CHANCES_PREMIUM} chances sur ${TOTAL_TIRAGE}) !<br>Une pièce unique et exceptionnelle vous attend 🤩`;
     } else {
       const modele = PRODUITS[Math.floor(Math.random() * PRODUITS.length)];
-      tirageResultat.innerHTML = `${modele.emoji} Votre bougie mystère : <strong>${modele.nom}</strong> !<br>Toujours 1 chance sur ${CHANCE_PREMIUM} de décrocher le modèle PREMIUM… retentez votre chance ! 😉`;
+      tirageResultat.innerHTML = `${modele.emoji} Votre bougie mystère : <strong>${modele.nom}</strong> !<br>Toujours ${CHANCES_PREMIUM} chances sur ${TOTAL_TIRAGE} de décrocher le modèle PREMIUM… retentez votre chance ! 😉`;
     }
 
     btnTirage.disabled = false;
